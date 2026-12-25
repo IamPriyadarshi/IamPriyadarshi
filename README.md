@@ -1,54 +1,25 @@
-<h1 align="left">Great coders automate the boring stuff.</h1>
+<h1 align="center">Hi 👋, I'm Priyadarshi Prabhakar</h1>
+<h3 align="center">A passionate cybersecurity learner</h3>
 
-###
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=iampriyadarshi&label=Profile%20views&color=0e75b6&style=flat" alt="iampriyadarshi" /> </p>
 
-<p align="left">My name is Priyadarshi Prabhakar and I'm a CSE 1 Year Student.</p>
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=iampriyadarshi" alt="iampriyadarshi" /></a> </p>
 
-###
+- 🔭 I’m currently working on **Cybersecurity Projects**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IamPriyadarshi/IamPriyadarshi/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IamPriyadarshi/IamPriyadarshi/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/IamPriyadarshi/IamPriyadarshi/output/pacman-contribution-graph.svg">
-</picture>
+- 🌱 I’m currently learning **CyberSecurity , Ethical Hacking**
 
-###
+- 👨‍💻 All of my projects are available at [github.com/IamPriyadarshi](github.com/IamPriyadarshi)
 
-<h2 align="left">About me</h2>
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+</p>
 
-###
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
 
-<p align="left">📚 I'm currently learning C Programming<br><br>🎲 Building a strong foundation — one step at a time<br><br>📧 Reach me : Priyadarshi012007@gmail.com</p>
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=iampriyadarshi&show_icons=true&locale=en&layout=compact" alt="iampriyadarshi" /></p>
 
-###
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=iampriyadarshi&show_icons=true&locale=en" alt="iampriyadarshi" /></p>
 
-<h2 align="left">I code with</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.simpleicons.org/c/A8B9CC" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/linux/FCC624" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-</div>
-
-###
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=IamPriyadarshi.IamPriyadarshi&"  />
-</div>
-
-###
-
-<div align="left">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
-  <a href="Priyadarshi012007@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  </a>
-</div>
-
-###
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=iampriyadarshi&" alt="iampriyadarshi" /></p>
