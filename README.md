@@ -92,7 +92,7 @@ Mindset    : Learn. Build. Break. Secure.
 <!-- Replace the example project links below with your actual repositories -->
 
 - 🔐 **Cybersecurity Projects** — Security-focused experiments and learning tools
-- 🅿️ **Smart Parking Allocation System** — DAA project using C and algorithms
+
 - 💻 **C Programming Projects** — Logic building and practical applications
 
 ---
@@ -103,9 +103,8 @@ Mindset    : Learn. Build. Break. Secure.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=IamPriyadarshi&show_icons=true&hide_border=true&bg_color=050816&title_color=00BFA6&icon_color=00BFA6&text_color=FFFFFF&include_all_commits=true" alt="GitHub statistics"/>
+<img src="https://github-stats-extended.vercel.app/api?username=IamPriyadarshi&show_icons=true&locale=en&theme=dark" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IamPriyadarshi&layout=compact&hide_border=true&bg_color=050816&title_color=00BFA6&text_color=FFFFFF" alt="Most used programming languages"/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=IamPriyadarshi&theme=dark&hide_border=true&background=050816&ring=00BFA6&fire=00BFA6&currStreakLabel=00BFA6" alt="GitHub contribution streak"/>
 
@@ -113,17 +112,7 @@ Mindset    : Learn. Build. Break. Secure.
 
 ---
 
-<!-- ========== CONTRIBUTION GRAPH ========== -->
 
-## `git log --activity` 📈
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=IamPriyadarshi&bg_color=050816&color=00BFA6&line=00BFA6&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
-
-</div>
-
----
 
 <!-- ========== CONNECT ========== -->
 
